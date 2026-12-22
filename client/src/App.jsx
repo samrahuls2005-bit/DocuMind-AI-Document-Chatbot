@@ -27,7 +27,7 @@ import {
 
 import "./style.css";
 
-const API = "http://localhost:5000/api";
+const API = "https://documind-ai-document-chatbot.onrender.com/api";
 
 const MESSAGES_KEY = "documind-chat-history-v3";
 const HISTORY_KEY = "documind-chat-history-list-v3";
