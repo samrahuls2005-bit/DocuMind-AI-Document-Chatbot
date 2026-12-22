@@ -23,7 +23,12 @@ const PINECONE_KEY = process.env.PINECONE_API_KEY;
 const PINECONE_HOST = process.env.PINECONE_INDEX_HOST;
 const INDEX_NAME = "documind-index";
 
-app.use(cors({ origin: "http://localhost:5173" }));
+app.use(cors({
+  origin: [
+    "http://localhost:5173",
+    "https://documind-ai-document-chatbot.netlify.app"
+  ]
+}));
 app.use(express.json({ limit: "2mb" }));
 
 // --------------------------------------------------
